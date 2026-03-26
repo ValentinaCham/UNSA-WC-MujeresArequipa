@@ -1,0 +1,21 @@
+scraping:
+  fuentes:
+  - diariocorreo
+  - elcomercio
+  - peru21
+  fecha_inicio: '2025-01-01'
+  fecha_fin: '2026-03-24'
+  exact_match: true
+  keywords:
+  - mujer arequipeña
+  - ingeniera arequipeña
+  - mujeres en arequipa
+  - aportes de la mujer
+  - rol de la mujer
+  - mujer en tecnología
+  - ingeniera de sistemas
+  - liderazgo femenino
+  archivo_intermedio: datos_crudos_arequipa
+analisis:
+  archivo_resultados: resultados_articulo.yaml
+  base_datos: noticias_articulos.db
